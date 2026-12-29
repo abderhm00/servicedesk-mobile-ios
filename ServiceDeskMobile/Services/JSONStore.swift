@@ -38,7 +38,7 @@ struct JSONStore {
             encodeur.outputFormatting = [.prettyPrinted, .sortedKeys]
             encodeur.dateEncodingStrategy = .iso8601
             let donnees = try encodeur.encode(valeur)
-            try donnees.write(to: urlFichier, options: .atomic)
+            try donnees.write(to: urlFichier, options: [.atomic, .completeFileProtection])
             return true
         } catch {
             print("Écriture impossible de \(nomFichier) : \(error)")
