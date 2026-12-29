@@ -1,0 +1,390 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0AEAC3F448087B9C152E4E1C /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2475A1EE799374356B8413F0 /* ContentView.swift */; };
+		16CF3A0859203B1CE27A0A25 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 139BB365BEDAD8B985214BBC /* MainTabView.swift */; };
+		178C912CA0DA4EFB512C5869 /* DonneesDemo.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADCCEBFACCA8E59EC9F4E3DC /* DonneesDemo.swift */; };
+		1D8972AE61594CABBEA2F053 /* JSONStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 382E28143C642B22B60CBEA2 /* JSONStore.swift */; };
+		24EEEFCF81F1D276CCBAD42E /* TicketsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FB8DAEDBD82E2D91BE75B17 /* TicketsView.swift */; };
+		383F5BB32CA5F7A0453FF495 /* TicketsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BE237C8092AB7E997BEAA6C /* TicketsViewModel.swift */; };
+		3D65973606005A34747B621C /* ProfilView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28793925FF71FBE82D8A6925 /* ProfilView.swift */; };
+		4409515EF5A7FF6268AC76CD /* UtilisateursService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB1B03D7A2CA7CA8323FDD7A /* UtilisateursService.swift */; };
+		45F3865FF8A71142EDA38215 /* StatutTicket.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55CC1F8E5E5C92E0799B79FF /* StatutTicket.swift */; };
+		533A4E6E1B10551886099246 /* OptionsTickets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C85D3824E93E501F9F4796B /* OptionsTickets.swift */; };
+		551A585D9BA487C9728889E4 /* ServiceDeskMobileApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A74B5D83D80570818C63CDB2 /* ServiceDeskMobileApp.swift */; };
+		6295901241C365B53D9D2B8A /* CategorieTicket.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB1563839F83236C7E96A38D /* CategorieTicket.swift */; };
+		6D5775D946082AD208AE7610 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1BCE1FB69E14C5460612D8C6 /* Assets.xcassets */; };
+		71E9D9292D1DC4C0602B632E /* TicketDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2AA151FCED3E78C6149DEA5 /* TicketDetailView.swift */; };
+		7DC480DC128EEA7A236FA706 /* Utilisateur.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F38F8503F1DEF024491DC49 /* Utilisateur.swift */; };
+		7E568B1EBBA32682B277EDB2 /* ComposantsTickets.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8ECA6306FCDD3CE73F4B0DA /* ComposantsTickets.swift */; };
+		7F4E6F40E003ADD10915EE53 /* SessionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 763AFEB05AAEA01301959C62 /* SessionViewModel.swift */; };
+		8F49EADCDFD9110D0D34AF97 /* TicketFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2D9B3B350718E810E73E084 /* TicketFormView.swift */; };
+		940227214AFD3D273CCC062D /* ParametresView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EF4F8CE8EE600E7DD874B8D /* ParametresView.swift */; };
+		953E2335AE98D00CB1ACF677 /* LocalisationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A8D4CA60EC4C3A8F122D648 /* LocalisationService.swift */; };
+		96C1C20FCB48F0F97C8902BC /* TicketsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A3078233B5570E7E85352E6 /* TicketsService.swift */; };
+		9B60CC586F7C848132505564 /* CarteTicketsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08142A8CC15136E0D33FEDC0 /* CarteTicketsView.swift */; };
+		9DE6C1B7C5AE9A61A7C647A9 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 9CE41A0876292FFC2EBCC1C2 /* Localizable.xcstrings */; };
+		A433152691061405CB6078B9 /* PrioriteTicket.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CD3780ABF9F52B1562BCDDE /* PrioriteTicket.swift */; };
+		AC879F5F9B9034C511703378 /* AccueilView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12C6A7FD4F4418DE5D46A08F /* AccueilView.swift */; };
+		B13428F2634EF165D04C98E3 /* LangueApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E029AA44D60F5421BCB94E4 /* LangueApp.swift */; };
+		E2A3A96E03327A357A194228 /* MotDePasseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1AF39D7DE7C3C39607DFDBD /* MotDePasseView.swift */; };
+		E4FAEF7F28F51AB3E53CE1C9 /* Ticket.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79FAF92B654B18B69FD1CB06 /* Ticket.swift */; };
+		FC0B977BE8D628866E8129DB /* ConnexionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCEE020348C8875C3F42C67E /* ConnexionView.swift */; };
+		FCED12C9BE8D2F7443286AA6 /* InscriptionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A011B9A699D3AA4A81331000 /* InscriptionView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		08142A8CC15136E0D33FEDC0 /* CarteTicketsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarteTicketsView.swift; sourceTree = "<group>"; };
+		12C6A7FD4F4418DE5D46A08F /* AccueilView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccueilView.swift; sourceTree = "<group>"; };
+		139BB365BEDAD8B985214BBC /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		1BCE1FB69E14C5460612D8C6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1F38F8503F1DEF024491DC49 /* Utilisateur.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Utilisateur.swift; sourceTree = "<group>"; };
+		2475A1EE799374356B8413F0 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		28793925FF71FBE82D8A6925 /* ProfilView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfilView.swift; sourceTree = "<group>"; };
+		2C85D3824E93E501F9F4796B /* OptionsTickets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OptionsTickets.swift; sourceTree = "<group>"; };
+		382E28143C642B22B60CBEA2 /* JSONStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JSONStore.swift; sourceTree = "<group>"; };
+		4BE237C8092AB7E997BEAA6C /* TicketsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicketsViewModel.swift; sourceTree = "<group>"; };
+		55CC1F8E5E5C92E0799B79FF /* StatutTicket.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatutTicket.swift; sourceTree = "<group>"; };
+		6A3078233B5570E7E85352E6 /* TicketsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicketsService.swift; sourceTree = "<group>"; };
+		763AFEB05AAEA01301959C62 /* SessionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionViewModel.swift; sourceTree = "<group>"; };
+		79FAF92B654B18B69FD1CB06 /* Ticket.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ticket.swift; sourceTree = "<group>"; };
+		7A8D4CA60EC4C3A8F122D648 /* LocalisationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalisationService.swift; sourceTree = "<group>"; };
+		7FB8DAEDBD82E2D91BE75B17 /* TicketsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicketsView.swift; sourceTree = "<group>"; };
+		8CD3780ABF9F52B1562BCDDE /* PrioriteTicket.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrioriteTicket.swift; sourceTree = "<group>"; };
+		8E029AA44D60F5421BCB94E4 /* LangueApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LangueApp.swift; sourceTree = "<group>"; };
+		9CE41A0876292FFC2EBCC1C2 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		9EF4F8CE8EE600E7DD874B8D /* ParametresView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParametresView.swift; sourceTree = "<group>"; };
+		A011B9A699D3AA4A81331000 /* InscriptionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InscriptionView.swift; sourceTree = "<group>"; };
+		A2AA151FCED3E78C6149DEA5 /* TicketDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicketDetailView.swift; sourceTree = "<group>"; };
+		A2D9B3B350718E810E73E084 /* TicketFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicketFormView.swift; sourceTree = "<group>"; };
+		A74B5D83D80570818C63CDB2 /* ServiceDeskMobileApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceDeskMobileApp.swift; sourceTree = "<group>"; };
+		A8ECA6306FCDD3CE73F4B0DA /* ComposantsTickets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComposantsTickets.swift; sourceTree = "<group>"; };
+		ADCCEBFACCA8E59EC9F4E3DC /* DonneesDemo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DonneesDemo.swift; sourceTree = "<group>"; };
+		BDFCE515EF81D393B8476C15 /* ServiceDeskMobile.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ServiceDeskMobile.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CB1563839F83236C7E96A38D /* CategorieTicket.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategorieTicket.swift; sourceTree = "<group>"; };
+		D1AF39D7DE7C3C39607DFDBD /* MotDePasseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotDePasseView.swift; sourceTree = "<group>"; };
+		FB1B03D7A2CA7CA8323FDD7A /* UtilisateursService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UtilisateursService.swift; sourceTree = "<group>"; };
+		FCEE020348C8875C3F42C67E /* ConnexionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnexionView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9FC1F8270AA213F596F5FE3D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0923DA1E37CC76710BD66846 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				763AFEB05AAEA01301959C62 /* SessionViewModel.swift */,
+				2C85D3824E93E501F9F4796B /* OptionsTickets.swift */,
+				4BE237C8092AB7E997BEAA6C /* TicketsViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		1988E22FC3287EB5796B40D3 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				28793925FF71FBE82D8A6925 /* ProfilView.swift */,
+				D1AF39D7DE7C3C39607DFDBD /* MotDePasseView.swift */,
+				139BB365BEDAD8B985214BBC /* MainTabView.swift */,
+				A011B9A699D3AA4A81331000 /* InscriptionView.swift */,
+				FCEE020348C8875C3F42C67E /* ConnexionView.swift */,
+				08142A8CC15136E0D33FEDC0 /* CarteTicketsView.swift */,
+				12C6A7FD4F4418DE5D46A08F /* AccueilView.swift */,
+				A8ECA6306FCDD3CE73F4B0DA /* ComposantsTickets.swift */,
+				9EF4F8CE8EE600E7DD874B8D /* ParametresView.swift */,
+				A2AA151FCED3E78C6149DEA5 /* TicketDetailView.swift */,
+				A2D9B3B350718E810E73E084 /* TicketFormView.swift */,
+				7FB8DAEDBD82E2D91BE75B17 /* TicketsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		1E78B559816E575FC0BDB29C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BDFCE515EF81D393B8476C15 /* ServiceDeskMobile.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		21CE9CEEF1C383570349ECAB /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				FB1B03D7A2CA7CA8323FDD7A /* UtilisateursService.swift */,
+				7A8D4CA60EC4C3A8F122D648 /* LocalisationService.swift */,
+				382E28143C642B22B60CBEA2 /* JSONStore.swift */,
+				6A3078233B5570E7E85352E6 /* TicketsService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		2282C8A7A2DFEB174BC1FAEC = {
+			isa = PBXGroup;
+			children = (
+				8DC754F962330F9DBB9C86E6 /* ServiceDeskMobile */,
+				1E78B559816E575FC0BDB29C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8DC754F962330F9DBB9C86E6 /* ServiceDeskMobile */ = {
+			isa = PBXGroup;
+			children = (
+				2475A1EE799374356B8413F0 /* ContentView.swift */,
+				A74B5D83D80570818C63CDB2 /* ServiceDeskMobileApp.swift */,
+				ABC08E9AF421A1EC97561484 /* Models */,
+				21CE9CEEF1C383570349ECAB /* Services */,
+				0923DA1E37CC76710BD66846 /* ViewModels */,
+				1988E22FC3287EB5796B40D3 /* Views */,
+				1BCE1FB69E14C5460612D8C6 /* Assets.xcassets */,
+				9CE41A0876292FFC2EBCC1C2 /* Localizable.xcstrings */,
+			);
+			path = ServiceDeskMobile;
+			sourceTree = "<group>";
+		};
+		ABC08E9AF421A1EC97561484 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				1F38F8503F1DEF024491DC49 /* Utilisateur.swift */,
+				8E029AA44D60F5421BCB94E4 /* LangueApp.swift */,
+				CB1563839F83236C7E96A38D /* CategorieTicket.swift */,
+				ADCCEBFACCA8E59EC9F4E3DC /* DonneesDemo.swift */,
+				8CD3780ABF9F52B1562BCDDE /* PrioriteTicket.swift */,
+				55CC1F8E5E5C92E0799B79FF /* StatutTicket.swift */,
+				79FAF92B654B18B69FD1CB06 /* Ticket.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1822280F6B0881F495C33105 /* ServiceDeskMobile */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B483F6EB73610DE752E457A0 /* Build configuration list for PBXNativeTarget "ServiceDeskMobile" */;
+			buildPhases = (
+				E47C533713C9438D057D26E1 /* Sources */,
+				9FC1F8270AA213F596F5FE3D /* Frameworks */,
+				05AE05B62C255B9A1ABCA2D7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ServiceDeskMobile;
+			productName = ServiceDeskMobile;
+			productReference = BDFCE515EF81D393B8476C15 /* ServiceDeskMobile.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9E88446A3F44B57E975BE17B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					1822280F6B0881F495C33105 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 41A2CC2D5321B7BB2E956CA5 /* Build configuration list for PBXProject "ServiceDeskMobile" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = fr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				fr,
+				en,
+				Base,
+			);
+			mainGroup = 2282C8A7A2DFEB174BC1FAEC;
+			productRefGroup = 1E78B559816E575FC0BDB29C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1822280F6B0881F495C33105 /* ServiceDeskMobile */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		05AE05B62C255B9A1ABCA2D7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6D5775D946082AD208AE7610 /* Assets.xcassets in Resources */,
+				9DE6C1B7C5AE9A61A7C647A9 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E47C533713C9438D057D26E1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0AEAC3F448087B9C152E4E1C /* ContentView.swift in Sources */,
+				6295901241C365B53D9D2B8A /* CategorieTicket.swift in Sources */,
+				178C912CA0DA4EFB512C5869 /* DonneesDemo.swift in Sources */,
+				A433152691061405CB6078B9 /* PrioriteTicket.swift in Sources */,
+				45F3865FF8A71142EDA38215 /* StatutTicket.swift in Sources */,
+				E4FAEF7F28F51AB3E53CE1C9 /* Ticket.swift in Sources */,
+				551A585D9BA487C9728889E4 /* ServiceDeskMobileApp.swift in Sources */,
+				1D8972AE61594CABBEA2F053 /* JSONStore.swift in Sources */,
+				96C1C20FCB48F0F97C8902BC /* TicketsService.swift in Sources */,
+				533A4E6E1B10551886099246 /* OptionsTickets.swift in Sources */,
+				383F5BB32CA5F7A0453FF495 /* TicketsViewModel.swift in Sources */,
+				AC879F5F9B9034C511703378 /* AccueilView.swift in Sources */,
+				7E568B1EBBA32682B277EDB2 /* ComposantsTickets.swift in Sources */,
+				940227214AFD3D273CCC062D /* ParametresView.swift in Sources */,
+				71E9D9292D1DC4C0602B632E /* TicketDetailView.swift in Sources */,
+				8F49EADCDFD9110D0D34AF97 /* TicketFormView.swift in Sources */,
+				24EEEFCF81F1D276CCBAD42E /* TicketsView.swift in Sources */,
+				B13428F2634EF165D04C98E3 /* LangueApp.swift in Sources */,
+				7DC480DC128EEA7A236FA706 /* Utilisateur.swift in Sources */,
+				953E2335AE98D00CB1ACF677 /* LocalisationService.swift in Sources */,
+				4409515EF5A7FF6268AC76CD /* UtilisateursService.swift in Sources */,
+				7F4E6F40E003ADD10915EE53 /* SessionViewModel.swift in Sources */,
+				9B60CC586F7C848132505564 /* CarteTicketsView.swift in Sources */,
+				FC0B977BE8D628866E8129DB /* ConnexionView.swift in Sources */,
+				FCED12C9BE8D2F7443286AA6 /* InscriptionView.swift in Sources */,
+				16CF3A0859203B1CE27A0A25 /* MainTabView.swift in Sources */,
+				E2A3A96E03327A357A194228 /* MotDePasseView.swift in Sources */,
+				3D65973606005A34747B621C /* ProfilView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1D8C0C6B1D22EA8C7669B263 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		75BB3D5A44EA88B6630AB580 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8CKW7P6Q2A;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "ServiceDesk Mobile";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Votre position est utilisée pour localiser vos demandes d'intervention et les afficher sur la carte.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ca.collegeahuntsic.ServiceDeskMobileV2;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		78E9FF212122B0C0397A6DB4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8CKW7P6Q2A;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "ServiceDesk Mobile";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Votre position est utilisée pour localiser vos demandes d'intervention et les afficher sur la carte.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ca.collegeahuntsic.ServiceDeskMobileV2;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		BFD315016DE16320F7E2120C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		41A2CC2D5321B7BB2E956CA5 /* Build configuration list for PBXProject "ServiceDeskMobile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BFD315016DE16320F7E2120C /* Debug */,
+				1D8C0C6B1D22EA8C7669B263 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B483F6EB73610DE752E457A0 /* Build configuration list for PBXNativeTarget "ServiceDeskMobile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				75BB3D5A44EA88B6630AB580 /* Debug */,
+				78E9FF212122B0C0397A6DB4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9E88446A3F44B57E975BE17B /* Project object */;
+}
