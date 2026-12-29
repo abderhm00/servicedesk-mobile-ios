@@ -9,6 +9,11 @@ class SessionViewModel {
 
     init() {
         utilisateurs = service.charger()
+
+        // Les comptes de l'ancien format sont réenregistrés tout de suite, sans mot de passe en clair.
+        if utilisateurs.contains(where: { $0.provientAncienFormat }) {
+            enregistrer()
+        }
     }
 
 
@@ -41,7 +46,11 @@ class SessionViewModel {
 
     func connecter(courriel: String, motDePasse: String) -> Utilisateur? {
         let recherche = nettoyer(courriel).lowercased()
-        return utilisateurs.first { $0.courriel.lowercased() == recherche && $0.motDePasse == motDePasse }
+        guard let utilisateur = utilisateurs.first(where: { $0.courriel.lowercased() == recherche }),
+              utilisateur.verifier(motDePasse: motDePasse) else {
+            return nil
+        }
+        return utilisateur
     }
 
     func modifierProfil(id: UUID, prenom: String, nom: String) {
@@ -54,8 +63,8 @@ class SessionViewModel {
 
     func changerMotDePasse(id: UUID, actuel: String, nouveau: String) -> Bool {
         if let index = utilisateurs.firstIndex(where: { $0.id == id }),
-           utilisateurs[index].motDePasse == actuel {
-            utilisateurs[index].motDePasse = nouveau
+           utilisateurs[index].verifier(motDePasse: actuel) {
+            utilisateurs[index].changerMotDePasse(nouveau)
             enregistrer()
             return true
         }
